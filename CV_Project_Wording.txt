@@ -1,0 +1,17 @@
+Project Title:
+Customer Churn and Retention Analytics Dashboard | Python, Pandas, SQL, Dash, Plotly
+
+Best CV Bullets:
+- Analyzed 8,000 customer records to identify churn patterns, high-risk customers, revenue at risk, and retention opportunities.
+- Cleaned and transformed customer data using Python and Pandas, including tenure, plan type, contract type, support tickets, payment delays, satisfaction score, and churn status.
+- Built SQL queries to calculate churn rate, revenue at risk, segment-wise churn, support-ticket impact, and high-risk active customers.
+- Created an interactive Dash/Plotly dashboard to visualize churn KPIs, plan-wise churn, contract-wise churn, revenue risk, and customer satisfaction trends.
+- Generated business recommendations for retention campaigns, annual plan upgrades, and support follow-up actions.
+
+Short CV Version:
+- Analyzed 8,000 customer records using Python, Pandas, and SQL to identify churn patterns, revenue at risk, and high-risk customer segments.
+- Built an interactive Dash/Plotly dashboard to track churn KPIs, plan-wise churn, contract-wise churn, satisfaction trends, and retention opportunities.
+- Generated business recommendations for retention campaigns, annual plan upgrades, and customer support improvements.
+
+Skills Covered:
+Python, SQL, Pandas, Excel/CSV, Dash, Plotly, Data Cleaning, EDA, KPI Reporting, Dashboarding, Business Insights.
